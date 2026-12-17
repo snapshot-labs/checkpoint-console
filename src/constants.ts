@@ -39,6 +39,15 @@ export const NETWORKS: Network[] = [
     testnet: true
   },
   {
+    id: 'basesep',
+    name: 'Base Sepolia',
+    chainId: 84532,
+    indexer: 'basesep',
+    image:
+      'https://ipfs.snapshot.box/ipfs/QmaxRoHpxZd8PqccAynherrMznMufG6sdmHZLihkECXmZv',
+    testnet: true
+  },
+  {
     id: 'ethereum',
     name: 'Ethereum',
     chainId: 1,
@@ -132,7 +141,7 @@ export const NETWORKS: Network[] = [
     id: 'bnb-tn',
     name: 'BNB Testnet',
     chainId: 97,
-    indexer: 'bnb-tn',
+    indexer: 'bnbt',
     image:
       'https://ipfs.snapshot.box/ipfs/bafkreibll4la7wqerzs7zwxjne2j7ayynbg2wlenemssoahxxj5rbt6c64',
     testnet: true
